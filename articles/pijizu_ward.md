@@ -1,6 +1,6 @@
 ![[sluqecu_ward]]
 
-| <big>피지주구</big><br>福畴区 \| Pijizu Ward | < |
+| <table><tbody><tr><td>![[pijizu_ward_emblem.png\|64]]</td><td><big>**피지주구**</big><br>福畴区<br>Pijizu Ward</td></tr></tbody></table> | < |
 | :--: | :---: |
 | ![[map:16547,34477,-2\|400x160]] | < |
 | **경시현** | [[sluqecu_metropolis\|슬루케추시]] |
