@@ -1,13 +1,5 @@
-// 헤더 오른쪽 검색창: 제목만 검색
-//   기본       → article.json (문서, /w/)
-//   '분류:' …  → category.json (분류, /c/)
-//   '틀:' …    → templete.json (틀, /t/)
-//   '파일:' …  → file.json (파일, /f/)
-// layout.js가 머리글을 만든 뒤 initSearch(header)로 검색창을 붙임
-
 const collator = new Intl.Collator('ko');
 
-// 검색 대상 종류: 접두어, 인덱스 주소, 페이지 주소
 const KINDS = {
   article:  { prefix: '',      index: '/indexes/article.json',  dir: '/w/' },
   category: { prefix: '분류:', index: '/indexes/category.json', dir: '/c/' },
@@ -15,15 +7,11 @@ const KINDS = {
   file:     { prefix: '파일:', index: '/indexes/file.json',     dir: '/f/' },
 };
 
-// HTML 특수문자 이스케이프 (article.js를 다시 import하지 않으려고 따로 둠)
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-// 'a/b/c/' 같은 키에서 마지막 조각(슬러그)
 const slugOf = key => key.split('/').filter(Boolean).pop();
-
-// 인덱스는 처음 필요할 때 한 번만 불러옴 → [{ slug, title, url, key }]
 const cache = new Map();
 function loadIndex(kind) {
   if (!cache.has(kind)) {
@@ -41,7 +29,6 @@ function loadIndex(kind) {
   return cache.get(kind);
 }
 
-// 입력값 → { kind, term }
 function parseQuery(raw) {
   const q = raw.trim();
   for (const kind of ['category', 'template', 'file']) {
@@ -51,7 +38,6 @@ function parseQuery(raw) {
   return { kind: 'article', term: q };
 }
 
-// 제목 검색: 검색어가 제목 앞쪽에서 나올수록 위로, 위치가 같으면 가나다순 (개수 제한 없음)
 function search(items, term) {
   const t = term.toLowerCase();
   return items
@@ -61,7 +47,6 @@ function search(items, term) {
     .map(r => r.it);
 }
 
-// 제목에서 검색어 부분을 <mark>로 강조
 function highlight(title, term) {
   if (!term) return escapeHtml(title);
   const i = title.toLowerCase().indexOf(term.toLowerCase());
@@ -87,7 +72,7 @@ export function initSearch(header) {
   const list = box.querySelector('ul');
   let results = [];
   let active = -1;
-  let seq = 0;   // 늦게 도착한 이전 검색 결과를 버리기 위한 번호
+  let seq = 0;
 
   const close = () => {
     list.hidden = true;
@@ -136,14 +121,14 @@ export function initSearch(header) {
       : '';
     list.hidden = results.length ? false : true;
     input.setAttribute('aria-expanded', 'true');
-    setActive(-1);   // 처음엔 아무것도 강조하지 않음 (Enter는 첫 결과로 이동)
+    setActive(-1);
   }
 
   input.addEventListener('input', update);
   input.addEventListener('focus', () => { if (input.value.trim()) update(); });
 
   input.addEventListener('keydown', e => {
-    if (e.isComposing || e.keyCode === 229) return;   // 한글 조합 중에는 무시
+    if (e.isComposing || e.keyCode === 229) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
       if (!results.length) return;
       e.preventDefault();
@@ -161,7 +146,6 @@ export function initSearch(header) {
     }
   });
 
-  // 결과 위에 마우스를 올리면 선택 표시 이동 (터치에서는 하지 않음: iOS에서 첫 탭이 hover로 먹히는 걸 막음)
   list.addEventListener('pointermove', e => {
     if (e.pointerType !== 'mouse') return;
     const li = e.target.closest('.site-search-item');
@@ -170,21 +154,16 @@ export function initSearch(header) {
       if (i !== active) setActive(i);
     }
   });
-  // 마우스가 목록 밖으로 나가면 강조 해제
+
   list.addEventListener('pointerleave', e => {
     if (e.pointerType === 'mouse') setActive(-1);
   });
 
-  // 검색창 바깥을 누르면 닫음
   document.addEventListener('pointerdown', e => { if (!box.contains(e.target)) close(); });
-  // Tab 등으로 포커스가 다른 요소로 넘어갈 때만 닫음.
-  // relatedTarget이 없으면(iOS에서 링크를 탭하거나 키보드를 내린 경우) 닫지 않음:
-  // 여기서 닫아 버리면 click이 오기 전에 목록이 사라져 링크로 이동하지 못함
   box.addEventListener('focusout', e => {
     if (e.relatedTarget && !box.contains(e.relatedTarget)) close();
   });
 
-  // '/' 키로 검색창에 바로 포커스
   document.addEventListener('keydown', e => {
     if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
     const t = e.target;
