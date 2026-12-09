@@ -262,7 +262,6 @@
   max-width: 100%;
   height: auto;
   width: auto;
-  border-radius: var(--radius-l);
   outline: 2px solid transparent;
   outline-offset: 2px;
   transition: outline-color 0.15s ease;
