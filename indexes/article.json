@@ -25,6 +25,7 @@
   "cezsefu_line": { "title": "체즈세푸선", "category": [ "sluqecu_metro" ]},
   "xyazereda_line": { "title": "야제레다선", "category": [ "sluqecu_metro" ]},
   "sanyaqesa_line": { "title": "사냐케사선", "category": [ "sluqecu_metro" ]},
+  "sesharube_line": { "title": "세샤루베선", "category": [ "sluqecu_metro" ]},
   "xigoshazsha_region": { "title": "동경권", "category": [ "rushikowa_region" ]},
   "prefecture": { "title": "경시현", "category": [ "prefecture" ]},
   "yuriju_ward": { "title": "유리주구", "category": [ "sluqecu_ward" ]},
