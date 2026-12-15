@@ -1,6 +1,6 @@
 | <big>리하지초역</big><br>冬好駅 \| Rihajico Station | < | < |
 | :-: | :-: | :--: |
-| <small>[[qecude_station\|케추데]] 방면</small><br>[[ejibica_station\|에지비차]]<br>← 0.7 km | ![[tobarye_line_icon.png\|32]]<br><small>[[tobarye_line\|토바례선]]</small><br><small>(SQ0157)</small> | <small>[[rebeyo_station\|레베요]] 방면</small><br>[[pijizu_ward_office_station\|피지주구청]]<br>0.7 km → |
+| <small>[[qecudeba_station\|케추데바]] 방면</small><br>[[ejibica_station\|에지비차]]<br>← 0.7 km | ![[tobarye_line_icon.png\|32]]<br><small>[[tobarye_line\|토바례선]]</small><br><small>(SQ0157)</small> | <small>[[rebeyo_station\|레베요]] 방면</small><br>[[pijizu_ward_office_station\|피지주구청]]<br>0.7 km → |
 | ![[map:17810,34069,-1\|400x160]] | < | < |
 | **주소** | < | < |
 | [[sluqecu_metropolis\|슬루케추시]] [[pijizu_ward\|피지주구]] | < | < |

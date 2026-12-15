@@ -28,7 +28,7 @@
   "sesharube_line": { "title": "세샤루베선", "category": [ "sluqecu_metro" ]},
   "xigoshazsha_region": { "title": "동경권", "category": [ "rushikowa_region" ]},
   "prefecture": { "title": "경시현", "category": [ "prefecture" ]},
-  "yuriju_ward": { "title": "유리주구", "category": [ "sluqecu_ward" ]},
+  "righeju_ward": { "title": "리게주구", "category": [ "sluqecu_ward" ]},
   "shitobu_ward": { "title": "시토부구", "category": [ "sluqecu_ward" ]},
   "shishices_ward": { "title": "시시체스구", "category": [ "sluqecu_ward" ]},
   "miwha_ward": { "title": "미와구", "category": [ "sluqecu_ward" ]},

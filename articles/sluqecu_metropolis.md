@@ -42,7 +42,7 @@
 | 슬루케추시의 지역 구분 | < |
 | :-: | --- |
 | 도심부 | [[zbaedo_ward\|즈바에도구]], [[shishices_ward\|시시체스구]], [[lesawez_ward\|레사웨즈구]], [[miseme_ward\|미세메구]] |
-| 중부 | [[jeseceso_ward\|제세체소구]], [[yuriju_ward\|유리주구]], [[resjize_ward\|레스지제구]], [[shitobu_ward\|시토부구]] |
+| 중부 | [[jeseceso_ward\|제세체소구]], [[righeju_ward\|리게주구]], [[resjize_ward\|레스지제구]], [[shitobu_ward\|시토부구]] |
 | 동부 | [[merehanya_ward\|메레하냐구]], [[rireas_ward\|리레아스구]], [[remasesha_ward\|레마세샤구]], [[sezomuri_ward\|세조무리구]] |
 | 동남부 | [[asrinyu_ward\|아스리뉴구]], [[yujaseme_ward\|유자세메구]], [[kozewhora_ward\|코제워라구]], [[serkoshi_ward\|서코시구]] |
 | 남부 | [[whohercache_ward\|워허차체구]], [[pijizu_ward\|피지주구]], [[resexwa_ward\|레세와구]] |

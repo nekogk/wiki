@@ -3,7 +3,7 @@
 | :-: | :---: | :-: |
 | <small>외선순환</small><br>[[hatarechetu_station\|하타레체투]]<br>← 1.4 km | ![[shamojesa_line_icon.png\|32]]<br><small>[[gheza_line\|게자선]]</small><br><small>(HY12007)</small> | <small>내선순환</small><br>[[cherema_station\|체레마]]<br>2.6 km → |
 | <small>? 방면</small><br>[[hatarechetu_station\|하타레체투]]<br>← 1.5 km | ![[zshaseme_line_icon.png\|32]]<br><small>[[zshaseme_line\|즈샤세메선]]</small><br><small>(HY20500)</small> | <small>? 방면</small><br>[[rujewho_station\|루제워]]<br>2.3 km → |
-| <small>[[qecude_station\|케추데]] 방면</small><br>[[gyru_palace_station\|현림궁]]<br>← 0.6 km | ![[tobarye_line_icon.png\|32]]<br><small>[[tobarye_line\|토바례선]]</small><br><small>(SQ0153)</small> | <small>[[rebeyo_station\|레베요]] 방면</small><br>[[rewesuwhu_station\|레웨수우]]<br>0.8 km → |
+| <small>[[qecudeba_station\|케추데바]] 방면</small><br>[[gyru_palace_station\|현림궁]]<br>← 0.6 km | ![[tobarye_line_icon.png\|32]]<br><small>[[tobarye_line\|토바례선]]</small><br><small>(SQ0153)</small> | <small>[[rebeyo_station\|레베요]] 방면</small><br>[[rewesuwhu_station\|레웨수우]]<br>0.8 km → |
 | <small>[[cotarinyu_station\|초타리뉴]] 방면</small><br>[[rushizori_square_station\|루시조리광장]]<br>← 0.8 km | ![[hoker_line_icon.png\|32]]<br><small>[[hoker_line\|호커선]]</small><br><small>(SQ0456)</small> | <small>[[rishizujer_station\|리시주저]] 방면</small><br>[[dawhecache_station\|다웨차체]]<br>0.7 km → |
 | <small>[[shizomacho_station\|시조마초]] 방면</small><br>[[hatarechetu_park_station\|하타레체투공원]]<br>← 1.2 km | ![[crererube_line_icon.png\|32]]<br><small>[[crererube_line\|츠레레루베선]]</small><br><small>(SQ0664)</small> | <small>[[eshuwhi_station\|에슈위]] 방면</small><br>[[qecxyani_station\|케츠야니]]<br>1.4 km → |
 | ![[map:20050,36095,-1\|400x160]] | < | < |
@@ -24,7 +24,7 @@
 | [[tobarye_line\|토바례선]] | [[rimi_era\|리미]] 9년 입추 3일 | < |
 
 # 개요
-**슬루케추역**은 [[yuriju_station|유리주역]], [[lano_station|라노역]]과 함께 [[sluqecu_metropolis|슬루케추시]]의 중심역이다. [[yuriju_station|유리주역]], [[lano_station|라노역]]이 [[yezzori_line|예즈조리선]]을 통한 관문 역할을 한다면, 슬루케추역은 [[zshaseme_line|즈샤세메선]]의 사실상 유일한 관문역이다.
+**슬루케추역**은 [[righeju_station|리게주역]], [[lano_station|라노역]]과 함께 [[sluqecu_metropolis|슬루케추시]]의 중심역이다. [[righeju_station|리게주역]], [[lano_station|라노역]]이 [[yezzori_line|예즈조리선]]을 통한 관문 역할을 한다면, 슬루케추역은 [[zshaseme_line|즈샤세메선]]의 사실상 유일한 관문역이다.
 
 지하철 노선으로는 [[tobarye_line|토바례선]], [[hoker_line|호커선]], [[crererube_line|츠레레루베선]]의 환승역이다. 그 중 [[crererube_line|츠레레루베선]]은 이 역을 지나기 위해 [[qecxyani_station|케츠야니역]]과 [[hatarechetu_park_station|하타레체투공원역]] 사이에서 곡률이 크게 건설되었다.
 
@@ -32,7 +32,7 @@
 ## 역사
 슬루케추역은 [[zshaseme_line|즈샤세메선]]의 기점이 슬루케추역으로 개통되면서 문을 열었다. 개업 당시에는 크지 않은 지상역으로서 건설되었다.
 
-이후 슬루케추역에서 남쪽으로 향하는 [[zshaseme_line|즈샤세메선]]과 [[lano_station|라노역]]에서 서쪽으로 향하는 [[yezzori_line|예즈조리선]]을 직결하기 위해, 슬루케추역에서 [[yuriju_station|유리주]]를 지나 [[lano_station|라노]]를 잇는 지하 연결선이 계획되었다. 연결선 건설 당시 [[yuwhez_station|유웨즈역]]의 입지 조건상 최소 지하 3층 깊이로 건설해야 했는데, 지상의 슬루케추역에서 곧바로 이 깊이까지 선로를 내리기에는 역간 거리가 짧아 구배가 지나치게 심해지는 난점이 있었다. 그래서 당시 늘어난 철도 수요와 인파를 감당하기 위함이라는 또 다른 이유와 함께 슬루케추역을 재건축하여 선로를 지하 1층으로 낮추는 방식으로 확장하였다. 현재의 1층 대합실과 지하 승강장 구조가 이때 만들어진 것이다.
+이후 슬루케추역에서 남쪽으로 향하는 [[zshaseme_line|즈샤세메선]]과 [[lano_station|라노역]]에서 서쪽으로 향하는 [[yezzori_line|예즈조리선]]을 직결하기 위해, 슬루케추역에서 [[righeju_station|리게주]]를 지나 [[lano_station|라노]]를 잇는 지하 연결선이 계획되었다. 연결선 건설 당시 [[yuwhez_station|유웨즈역]]의 입지 조건상 최소 지하 3층 깊이로 건설해야 했는데, 지상의 슬루케추역에서 곧바로 이 깊이까지 선로를 내리기에는 역간 거리가 짧아 구배가 지나치게 심해지는 난점이 있었다. 그래서 당시 늘어난 철도 수요와 인파를 감당하기 위함이라는 또 다른 이유와 함께 슬루케추역을 재건축하여 선로를 지하 1층으로 낮추는 방식으로 확장하였다. 현재의 1층 대합실과 지하 승강장 구조가 이때 만들어진 것이다.
 
 ## 환승
 - 게자선 ↔ 즈샤세메선: 지하 1층 승강장에서 한 층 위로 올라갔다가 다시 내려가면 된다. 안내판은 지하 2층으로 내려가라고 적혀 있지만, 지하 2층은 도시철도 노선에서 올라오는 환승객들과 겹쳐서 혼잡한 경우가 많다.
@@ -87,6 +87,6 @@
 | 1 | ![[tobarye_line_icon.png\|16]] [[tobarye_line\|토바례선]] | 완행 | [[ejibica_station\|에지비차]], [[sarikoje_station\|사리코제]], [[rebeyo_station\|레베요]] 방면 |
 | 2 | ^ | 급행 | [[rebeyo_station\|레베요]] 방면 |
 | ^ | ^ | 쾌속 | [[rebeyo_station\|레베요]] 방면 |
-| 3 | ^ | 급행 | [[yurisheco_station\|유리셰초]], [[qecude_station\|케추데]] 방면 |
+| 3 | ^ | 급행 | [[yurisheco_station\|유리셰초]], [[qecudeba_station\|케추데바]] 방면 |
 | ^ | ^ | 쾌속 | [[yurisheco_station\|유리셰초]] 방면 |
 | 4 | ^ | 완행 | [[ryudamuko_station\|류다무코]], [[mitariju_zoritulye_station\|미타리주조리툴례]], [[yurisheco_station\|유리셰초]] 방면 |
