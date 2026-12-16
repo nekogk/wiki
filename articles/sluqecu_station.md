@@ -60,9 +60,9 @@
 | 1 | ![[zshaseme_line_icon.png\|16]] [[zshaseme_line\|즈샤세메선]] | 일반열차 | [[creseme_station\|츠레세메]] 방면 |
 | 2 | ^ | ^ | [[creseme_station\|츠레세메]] 방면 |
 | 3 | ^ | 고속열차 | [[creseme_station\|츠레세메]] 방면 |
-| 4 | ![[yezzori_line_icon.png\|16]] [[yezzori_line\|예즈조리선]] | ^ | [[xijiqa_station\|이지카]], [[sluseche_station\|슬루세체]] 방면 |
+| 4 | ![[yezzori_line_icon.png\|16]] [[yezzori_line\|예즈조리선]] | ^ | [[xijiqa_station\|이지카]], [[sliseche_station\|슬리세체]] 방면 |
 | ^ | ![[zshaseme_line_icon.png\|16]] [[zshaseme_line\|즈샤세메선]] | ^ | [[yuriris_station\|유리리스]] 방면 |
-| 5 | ![[yezzori_line_icon.png\|16]] [[yezzori_line\|예즈조리선]] | 일반열차 | [[xijiqa_station\|이지카]], [[sluseche_station\|슬루세체]] 방면 |
+| 5 | ![[yezzori_line_icon.png\|16]] [[yezzori_line\|예즈조리선]] | 일반열차 | [[xijiqa_station\|이지카]], [[sliseche_station\|슬리세체]] 방면 |
 | ^ | ![[zshaseme_line_icon.png\|16]] [[zshaseme_line\|즈샤세메선]] | ^ | [[yuriris_station\|유리리스]] 방면 |
 | 6 | ^ | 완행 | ? 방면 |
 | 7 | ^ | 급행 | ? 방면 |
