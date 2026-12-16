@@ -5,7 +5,7 @@
 | **노선 정보** | < |
 | **노선 분류** | 도시철도 |
 | **차량 분류** | 중형 중전철 |
-| **기점** | 1432역 |
+| **기점** | [[cayusanya_station\|차유사냐역]] |
 | **종점** | [[kawacheqa_station\|카와체카역]] |
 | **역 수** | 24개 |
 | **상징색** | 적갈색 <small>(#6C1B1A)</small> |
@@ -21,7 +21,7 @@
 | **개통 연혁** | ? |
 
 # 개요
-**사냐케사선**은 1432역에서 [[kawacheqa_station|카와체카역]]을 잇는 [[xigoshazsha_region|동경권]] 전철 노선이다.
+**사냐케사선**은 [[cayusanya_station\|차유사냐역]]에서 [[kawacheqa_station|카와체카역]]을 잇는 [[xigoshazsha_region|동경권]] 전철 노선이다.
 
 # 건설 목적
 

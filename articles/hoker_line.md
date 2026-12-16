@@ -5,7 +5,7 @@
 | **노선 정보** | < |
 | **노선 분류** | 도시철도 |
 | **차량 분류** | 대형 중전철 |
-| **기점** | [[cocarinyu_station\|초차리뉴]], 492역 |
+| **기점** | [[cocarinyu_station\|초차리뉴]], [[dawhoso_station\|다워소]] |
 | **종점** | [[rishizujer_station\|리시주저]] |
 | **역 수** | 87개 |
 | **상징색** | 파란색 <smallll>(#309AD6)</small> |
