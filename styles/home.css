@@ -37,7 +37,6 @@
   max-width: 21.5rem;
   display: block;
   padding: 0.5rem 1rem;
-  padding-left: calc(1rem + 4px);
   background: var(--bg);
   border: 1px solid var(--line);
   border-radius: 0;
