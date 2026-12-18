@@ -1,7 +1,7 @@
 ![[coroji_metropolis]]
 ![[sliseche_ward]]
 
-| <table><tbody><tr><td>![[sliseche_metropolis_emblem.png\|64]]</td><td><big>**슬리세체시**</big><br>緑泉京<br>sliseche Metropolis</td></tr></tbody></table> | < |
+| <table><tbody><tr><td>![[sliseche_metropolis_emblem.png\|64]]</td><td><big>**슬리세체시**</big><br>緑泉京<br>Sliseche Metropolis</td></tr></tbody></table> | < |
 | :---: | :--: |
 | **시청 소재지** | [[nyega_ward\|녜가구]] 조리체카 1가 13-24 |
 | **주** | [[kamile_state\|카밀레주]] |
