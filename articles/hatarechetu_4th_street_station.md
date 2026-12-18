@@ -17,13 +17,10 @@
 # 개요
 **하타레체투4가역**은 [[sluqecu_metropolis|슬루케추시]] 지하철 [[zshashizu_line|즈샤시주선]]과 [[crererube_line|츠레레루베선]]의 환승역이다.
 
-
 # 역 정보
-## 역사
+역명은 [[zshashizu_line\|즈샤시주선]]의 역사가 위치한 하타레체투 4가에서 따왔다. 다만 [[crererube_line\|츠레레루베선]] 역사의 경우 주소지는 유웨즈 3가로 되어 있다.
 
-## 환승
-- 즈샤시주선 완행 ↔ 즈샤시주선 급행: 같은 방향이라면 하차한 승강장의 반대편에서 탑승할 수 있다.
-- 즈샤시주선 ↔ 츠레레루베선: 지하 2층 대합실을 통해서만 환승할 수 있다.
+환승은 지하 2층 대합실을 거쳐서 해야 한다.
 
 # 승강장
 ## 즈샤시주선
@@ -49,7 +46,29 @@
 | \| | 1 | 2 | \| |
 | ↓ [[hatarechetu_park_station\|하타레체투공원]] | < | < | < 
 
+| | | | |
+| :-: | :-: | :-: | :- |
+| 1 | ![[crererube_line_icon.png\|16]] [[crererube_line\|츠레레루베선]] | 완행 | [[whohercache_station\|워허차체]], [[bipejoda_station\|비페조다]], [[eshuwhi_station\|에슈위]] 방면 |
+| ^ | ^ | 급행 | [[eshuwhi_station\|에슈위]] 방면 |
+| 2 | ^ | 완행 | [[shizomacho_station\|시조마초]] 방면 |
+| ^ | ^ | 급행 | [[shizomacho_station\|시조마초]] 방면 |
+
+# 완급결합
+## 즈샤시주선
 | | | |
-| :-: | :-: | :- |
-| 1 | ![[crererube_line_icon.png\|16]] [[crererube_line\|츠레레루베선]] | [[whohercache_station\|워허차체]], [[bipejoda_station\|비페조다]], [[eshuwhi_station\|에슈위]] 방면 |
-| 2 | ^ | [[shizomacho_station\|시조마초]] 방면 |
+| :--: | :-: | :-: |
+| <small>[[rubezujer_station\|루베주저]] 방면</small><br>[[metropolitan_city_hall_station\|시청]]<br>← 0.6 km | 급행 | <small>[[remaxili_station\|레마일리]] 방면</small><br>[[hatarechetu_6th_street_station\|하타레체투6가]]<br>1.5 km → |
+| ^ | 완행 | <small>[[remaxili_station\|레마일리]] 방면</small><br>[[shishices_ward_office_station\|시시체스구청]]<br>0.8 km → |
+
+## 츠레레루베선
+
+| | | |
+| :--: | :-: | :-: |
+| <small>[[shizomacho_station\|시조마초]] 방면</small><br>[[central_bank_station\|중앙은행]]<br>← 0.5 km | 급행 | <small>[[eshuwhi_station\|에슈위]] 방면</small><br>[[hatarechetu_park_station\|하타레체투공원]]<br>0.6 km → |
+| ^ | 완행 | ^ |
+
+# 둘러보기
+
+![[zshashizu_station]]
+
+![[crererube_station]]
