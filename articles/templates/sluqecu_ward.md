@@ -1,5 +1,5 @@
 
-| <table><tbody><tr><td>![[sluqecu_metropolis_emblem.png\|48]]</td><th>[[sluqecu_metropolis\|슬루케추시]]<br><big>구읍</big></th></tr></tbody></table> | < | < | < | < |
+| <table><tbody><tr><td>![[sluqecu_metropolis_emblem.png\|48]]</td><th>**[[sluqecu_metropolis\|슬루케추시]]**<br><big>**구읍**</big></th></tr></tbody></table> | < | < | < | < |
 | :---: | :--: | :--: | :-: | :--: |
 | ![[zbaedo_ward_emblem.png\|32]]<br>[[zbaedo_ward\|즈바에도구]] | ![[shishices_ward_emblem.png\|32]]<br>[[shishices_ward\|시시체스구]] | ![[lesawez_ward_emblem.png\|32]]<br>[[lesawez_ward\|레사웨즈구]] | [[miseme_ward\|미세메구]] | ![[jeseceso_ward_emblem.png\|32]]<br>[[jeseceso_ward\|제세체소구]] |
 | ![[righeju_ward_emblem.png\|32]]<br>[[righeju_ward\|리게주구]] | [[resjize_ward\|레스지제구]] | [[shitobu_ward\|시토부구]] | [[merehanya_ward\|메레하냐구]] | [[rireas_ward\|리레아스구]] |

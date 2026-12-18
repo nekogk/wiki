@@ -1,13 +1,15 @@
 @import url('./common.css');
 
 .page-title {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.5rem;
   margin: 2rem 0 0;
   font-size: 2.5rem;
   letter-spacing: -0.02em;
 }
 
 .page-intro {
-  margin: 2rem 0 1rem;
+  margin: 0.5rem 0 1rem;
   font-family: var(--sans-font);
 }
 
@@ -15,7 +17,8 @@
   margin: 2rem 0 1rem;
   padding: 0.5rem 0;
   font-family: var(--heading-font);
-  color: var(--beige);
+  color: var(--text);
+  border-bottom: 1px solid var(--line);
   font-size: 2rem;
   font-variant-numeric: tabular-nums;
 }
@@ -37,12 +40,12 @@
   padding: 0.5rem 1rem;
   padding-left: calc(1rem + 4px);
   background: var(--bg);
-  border: 0;
-  border-radius: var(--radius-l);
+  border: 1px solid var(--line);
+  border-radius: 0;
   color: var(--text);
   text-decoration: none;
   overflow: hidden;
-  transition: background 0.15s ease, outline-color 0.15s ease;
+  transition: background 0.15s ease, border-color 0.15s ease, outline-color 0.15s ease;
   outline: 2px solid transparent;
 }
 
@@ -53,19 +56,21 @@
   bottom: 0;
   left: 0;
   width: 4px;
-  background: var(--beige);
-  opacity: 0.8;
+  background: var(--line);
+  opacity: 0;
   pointer-events: none;
   transition: opacity 0.15s ease;
 }
 
 .post-card:hover {
-  background: var(--glass-hover);
+  border-color: var(--muted);
 }
-.post-card:hover::before,
-.post-card:focus-visible::before { opacity: 1; }
 .post-card:hover .post-title,
-.post-card:focus-visible .post-title { color: var(--beige); }
+.post-card:focus-visible .post-title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
 
 .post-head {
   display: flex;
@@ -77,6 +82,7 @@
 }
 
 .post-title {
+  color: var(--pink);
   margin: 0;
   font-size: 1.75rem;
 }

@@ -12,7 +12,7 @@
   "pejeseme_metropolis": { "title": "페제세메시",  "category": [ "coroji_metropolis", "ectenium_city", "prefecture" ]},
   "rechefacu_metropolis": { "title": "레체파추시",  "category": [ "coroji_metropolis", "prefecture", "capital_city" ]},
   "sluqecu_metropolis": { "title": "슬루케추시", "category": [ "coroji_metropolis", "rushikowa_city", "prefecture", "capital_city"]},
-  "sluseche_metropolis": { "title": "슬루세체시", "category": [ "coroji_metropolis", "rushikowa_city", "prefecture" ]},
+  "sliseche_metropolis": { "title": "슬리세체시", "category": [ "coroji_metropolis", "rushikowa_city", "prefecture" ]},
   "creseme_metropolis": { "title": "츠레세메시", "category": [ "coroji_metropolis", "rushikowa_city", "prefecture" ]},
   "tobarye_line": { "title": "토바례선", "category": [ "sluqecu_metro" ]},
   "zshashizu_line": { "title": "즈샤시주선", "category": [ "sluqecu_metro" ]},
