@@ -2,7 +2,7 @@
 | <big>레웨수우역</big><br>偉風駅 \| Rewesuwhu Station | < | < |
 | :--: | :-: | :---: |
 | <small>[[qecudeba_station\|케추데바]] 방면</small><br>[[sluqecu_station\|슬루케추]]<br>← 0.8 km | ![[tobarye_line_icon.png\|32]]<br><small>[[tobarye_line\|토바례선]]</small><br><small>(SQ0154)</small> | <small>[[rebeyo_station\|레베요]] 방면</small><br>[[cesezema_station\|체세제마]]<br>0.7 km → |
-| ![[map:19451,35613,-1\|400x160]] | < | < |
+| ![[map:19445,35496,-1\|400x160]] | < | < |
 | **주소** | < | < |
 | [[sluqecu_metropolis\|슬루케추시]] [[shishices_ward\|시시체스구]] | < | < |
 | [[tobarye_line\|토바례선]] | 레웨수우가 2-16 | < |

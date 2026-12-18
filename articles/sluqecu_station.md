@@ -5,8 +5,8 @@
 | <small>? 방면</small><br>[[hatarechetu_station\|하타레체투]]<br>← 1.5 km | ![[zshaseme_line_icon.png\|32]]<br><small>[[zshaseme_line\|즈샤세메선]]</small><br><small>(HY20500)</small> | <small>? 방면</small><br>[[rujewho_station\|루제워]]<br>2.3 km → |
 | <small>[[qecudeba_station\|케추데바]] 방면</small><br>[[gyru_palace_station\|현림궁]]<br>← 0.6 km | ![[tobarye_line_icon.png\|32]]<br><small>[[tobarye_line\|토바례선]]</small><br><small>(SQ0153)</small> | <small>[[rebeyo_station\|레베요]] 방면</small><br>[[rewesuwhu_station\|레웨수우]]<br>0.8 km → |
 | <small>[[cocarinyu_station\|초차리뉴]] 방면</small><br>[[rushizori_square_station\|루시조리광장]]<br>← 0.8 km | ![[hoker_line_icon.png\|32]]<br><small>[[hoker_line\|호커선]]</small><br><small>(SQ0456)</small> | <small>[[rishizujer_station\|리시주저]] 방면</small><br>[[dawhecache_station\|다웨차체]]<br>0.7 km → |
-| <small>[[shizomacho_station\|시조마초]] 방면</small><br>[[hatarechetu_park_station\|하타레체투공원]]<br>← 1.2 km | ![[crererube_line_icon.png\|32]]<br><small>[[crererube_line\|츠레레루베선]]</small><br><small>(SQ0664)</small> | <small>[[eshuwhi_station\|에슈위]] 방면</small><br>[[qecxyani_station\|케츠야니]]<br>1.4 km → |
-| ![[map:20050,36095,-1\|400x160]] | < | < |
+| <small>[[shizomacho_station\|시조마초]] 방면</small><br>[[hatarechetu_park_station\|하타레체투공원]]<br>← 1.2 km | ![[crererube_line_icon.png\|32]]<br><small>[[crererube_line\|츠레레루베선]]</small><br><small>(SQ0664)</small> | <small>[[byuryuda_station\|뷰류다]] 방면</small><br>[[qecxyani_station\|케츠야니]]<br>1.4 km → |
+| ![[map:20033,36022,-1\|400x160]] | < | < |
 | **주소** | < | < |
 | [[sluqecu_metropolis\|슬루케추시]] [[shishices_ward\|시시체스구]] | < | < |
 | [[gheza_line\|게자선]] | 케츠야니가 3-1 | < |

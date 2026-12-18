@@ -4,7 +4,7 @@
 | <small>[[qecudeba_station\|케추데바]] 방면</small><br>[[sebucheqa_station\|세부체카]]<br>← 1.2 km | ![[tobarye_line_icon.png\|32]]<br><small>[[tobarye_line\|토바례선]]</small><br><small>(SQ0150)</small> | <small>[[rebeyo_station\|레베요]] 방면</small><br>[[hatarechetu_station\|하타레체투]]<br>0.5 km → |
 | <small>[[rubezujer_station\|루베주저]] 방면</small><br>[[hatarechetu_1st_street_station\|하타레체투1가]]<br>← 0.9 km | ![[zshashizu_line_icon.png\|32]]<br><small>[[zshashizu_line\|즈샤시주선]]</small><br><small>(SQ0250)</small> | <small>[[remaxili_station\|레마일리]] 방면</small><br>[[hatarechetu_4th_street_station\|하타레체투4가]]<br>0.6 km → |
 | <small>[[dabasha_station\|다바샤]] 방면</small><br>[[yuwhez_station\|유웨즈]]<br>← 0.5 km | ![[hatarechetu_line_icon.png\|32]]<br><small>[[hatarechetu_line\|하타레체투선]]</small><br><small>(HR49)</small> | <small>[[remari_station\|레마리]] 방면</small><br>[[hatarechetu_station\|하타레체투]]<br>0.5 km → |
-| ![[map:21646,36713,-1\|400x160]] | < | < |
+| ![[map:21656,36702,-1\|400x160]] | < | < |
 | **주소** | < | < |
 | [[sluqecu_metropolis\|슬루케추시]] [[shishices_ward\|시시체스구]] | < | < |
 | [[tobarye_line\|토바례선]] | 유웨즈 2가 4-9 | < |

@@ -2,8 +2,8 @@
 | <big>하타레체투4가역</big><br>初地四番街駅 \| Hatarechetu 4th street Station | < | < |
 | :--: | :-: | :-: |
 | <small>[[rubezujer_station\|루베주저]] 방면</small><br>[[metropolitan_city_hall_station\|시청]]<br>← 0.6 km | ![[zshashizu_line_icon.png\|32]]<br><small>[[zshashizu_line\|즈샤시주선]]</small><br><small>(SQ0251)</small> | <small>[[remaxili_station\|레마일리]] 방면</small><br>[[shishices_ward_office_station\|시시체스구청]]<br>0.8 km → |
-| <small>[[shizomacho_station\|시조마초]] 방면</small><br>[[central_bank_station\|중앙은행]]<br>← 0.5 km | ![[crererube_line_icon.png\|32]]<br><small>[[crererube_line\|츠레레루베선]]</small><br><small>(SQ0662)</small> | <small>[[eshuwhi_station\|에슈위]] 방면</small><br>[[hatarechetu_park_station\|하타레체투공원]]<br>0.6 km → |
-| ![[map:21771,36080,-1\|400x160]] | < | < |
+| <small>[[shizomacho_station\|시조마초]] 방면</small><br>[[central_bank_station\|중앙은행]]<br>← 0.5 km | ![[crererube_line_icon.png\|32]]<br><small>[[crererube_line\|츠레레루베선]]</small><br><small>(SQ0662)</small> | <small>[[byuryuda_station\|뷰류다]] 방면</small><br>[[hatarechetu_park_station\|하타레체투공원]]<br>0.6 km → |
+| ![[map:21788,36106,-1\|400x160]] | < | < |
 | **주소** | < | < |
 | [[sluqecu_metropolis\|슬루케추시]] [[shishices_ward\|시시체스구]] | < | < |
 | [[zshashizu_line\|즈샤시주선]] | 하타레체투 4가 1-5 | < |
@@ -48,8 +48,8 @@
 
 | | | | |
 | :-: | :-: | :-: | :- |
-| 1 | ![[crererube_line_icon.png\|16]] [[crererube_line\|츠레레루베선]] | 완행 | [[whohercache_station\|워허차체]], [[bipejoda_station\|비페조다]], [[eshuwhi_station\|에슈위]] 방면 |
-| ^ | ^ | 급행 | [[eshuwhi_station\|에슈위]] 방면 |
+| 1 | ![[crererube_line_icon.png\|16]] [[crererube_line\|츠레레루베선]] | 완행 | [[whohercache_station\|워허차체]], [[bipejoda_station\|비페조다]], [[byuryuda_station\|뷰류다]] 방면 |
+| ^ | ^ | 급행 | [[byuryuda_station\|뷰류다]] 방면 |
 | 2 | ^ | 완행 | [[shizomacho_station\|시조마초]] 방면 |
 | ^ | ^ | 급행 | [[shizomacho_station\|시조마초]] 방면 |
 
@@ -64,7 +64,7 @@
 
 | | | |
 | :--: | :-: | :-: |
-| <small>[[shizomacho_station\|시조마초]] 방면</small><br>[[central_bank_station\|중앙은행]]<br>← 0.5 km | 급행 | <small>[[eshuwhi_station\|에슈위]] 방면</small><br>[[hatarechetu_park_station\|하타레체투공원]]<br>0.6 km → |
+| <small>[[shizomacho_station\|시조마초]] 방면</small><br>[[central_bank_station\|중앙은행]]<br>← 0.5 km | 급행 | <small>[[byuryuda_station\|뷰류다]] 방면</small><br>[[hatarechetu_park_station\|하타레체투공원]]<br>0.6 km → |
 | ^ | 완행 | ^ |
 
 # 둘러보기

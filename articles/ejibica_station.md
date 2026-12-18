@@ -4,7 +4,7 @@
 | <small>[[rujewho_station\|루제워]] 방면</small><br>[[rujewho_station\|루제워]]<br>←1.1 km | ![[creresesha_line_icon.png\|32]]<br><small>[[creresesha_line\|츠레레세샤선]]</small><br><small>(HY21501)</small> | <small>[[futecoda_station\|푸테초다]]·[[smijiseda_station\|스미지세다]] 방면</small><br>[[sobecalye_station\|소베찰례]]<br>1.2 km → |
 | <small>[[qecudeba_station\|케추데바]] 방면</small><br>[[cesezema_station\|체세제마]]<br>← 0.8 km | ![[tobarye_line_icon.png\|32]]<br><small>[[tobarye_line\|토바례선]]</small><br><small>(SQ0156)</small> | <small>[[rebeyo_station\|레베요]] 방면</small><br>[[rihajico_station\|리하지초]]<br>0.7 km → |
 | <small>[[lano_park_station\|라노공원]] 방면</small><br>[[cesezema_xigosha_station\|체세제마이고샤]]<br>← 0.8 km | ![[nijere_line_icon.png\|32]]<br><small>[[nijere_line\|니제레선]]</small><br><small>(NJ62)</small> | <small>시종착</small> |
-| ![[map:18297,34707,-1\|400x160]] | < | < |
+| ![[map:18257,34702,-1\|400x160]] | < | < |
 | **주소** | < | < |
 | [[sluqecu_metropolis\|슬루케추시]] [[pijizu_ward\|피지주구]] | < | < |
 | [[tobarye_line\|토바례선]] | 루제워2가 7-22 | < |
