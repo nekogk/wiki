@@ -12,14 +12,12 @@
   padding-bottom: 0.5rem;
   font-size: 2.5rem;
   margin: 2rem 0 0;
-  letter-spacing: -0.02em;
 }
 
 .article-meta {
-  margin: 0.25rem 0 0;
+  margin: 0.5rem 0 0;
   font-family: var(--sans-font);
   color: var(--muted);
-  letter-spacing: 0.02em;
 }
 
 .article-meta a {
@@ -55,7 +53,6 @@
 .article-body .heading-num {
   color: var(--text);
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0;
 }
 
 .article-body p,
@@ -256,7 +253,6 @@
 .callout-title {
   font-weight: 700;
   color: var(--c);
-  letter-spacing: 0.02em;
 }
 
 .file-view {
