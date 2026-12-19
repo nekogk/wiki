@@ -1,5 +1,4 @@
 ![[coroji_metropolis]]
-![[sliseche_ward]]
 
 | <table><tbody><tr><td>![[sliseche_metropolis_emblem.png\|64]]</td><td><big>**슬리세체시**</big><br>緑泉京<br>Sliseche Metropolis</td></tr></tbody></table> | < |
 | :---: | :--: |
