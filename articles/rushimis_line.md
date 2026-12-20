@@ -18,7 +18,7 @@
 | **궤간** | 1435mm |
 | **선로구성** | 복선 |
 | **통행방향** | 우측통행 |
-| **개통 연혁** | [[shoje_era\|쇼제]] 10년 [[rushimis_station\|루시미스]] ↔ [[miru_station\|미루]]<br>[[shoje_era\|쇼제]] 18년 [[miru_station\|미루]] ↔ [[ashisesha_station\|아시세샤]]<br>[[shoje_era\|쇼제]] 25년 [[ashisesha_station\|아시세샤]] ↔ [[jozekoghis_station\|조제코기스]]<br>[[whida_era\|위다]] 6년 [[jozekoghis_station\|조제코기스]] ↔ [[mizejiru_station\|미제지루]] |
+| **개통 연혁** | [[shoje_era\|쇼제]] 10년 [[rushimis_station\|루시미스]] ↔ [[miru_station\|미루]]<br>[[shoje_era\|쇼제]] 11년 [[miru_station\|미루]] ↔ [[ashisesha_station\|아시세샤]]<br>[[shoje_era\|쇼제]] 25년 [[ashisesha_station\|아시세샤]] ↔ [[jozekoghis_station\|조제코기스]]<br>[[whida_era\|위다]] 6년 [[jozekoghis_station\|조제코기스]] ↔ [[mizejiru_station\|미제지루]] |
 
 # 개요
 **루시미스선**은 [[rushimis_station|루시미스역]]에서 [[mizejiru_station|미제지루역]]을 잇는 [[xigoshazsha_region|동경권]] 전철 노선이다.
