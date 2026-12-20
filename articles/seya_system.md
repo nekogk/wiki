@@ -23,8 +23,8 @@
 | ![[ryajis.png\|160]] | [[ryajis\|랴지스(暁星)]] | 위성 없음 | 내행성<br>지구형 행성 |
 | ![[leghu.png\|160]] | [[leghu\|레구(地球)]] | 1 | 생명체 존재<br>지구형 행성 |
 | ![[dawhojis.png\|160]] | [[dawhojis\|다워지스(赤星)]] | 3 | 외행성<br>지구형 행성 |
-| ![[gheyobajis.png\|160]] | [[gheyobajis\|게요바지스(黄星)]] | | 외행성<br>목성형 행성<br>고리 있음 |
-| ![[buwase.png\|160]] | [[buwase\|부와세(氷王星)]] | | 외행성<br>얼음 행성<br>고리 있음 |
-| ![[kapajise.png\|160]] | [[kapajise\|카파지세(古柏星)]] | | 외행성<br>얼음 행성 |
-| ![[xeryerse.png\|160]] | [[xeryerse\|어여세(矮神星)]] | | 외행성<br>얼음 행성 |
+| ![[gheyobajis.png\|160]] | [[gheyobajis\|게요바지스(黄星)]] | 134 | 외행성<br>목성형 행성<br>고리 있음 |
+| ![[buwase.png\|160]] | [[buwase\|부와세(氷王星)]] | 34 | 외행성<br>얼음 행성<br>고리 있음 |
+| ![[kapajise.png\|160]] | [[kapajise\|카파지세(古柏星)]] | 8 | 외행성<br>얼음 행성 |
+| ![[xeryerse.png\|160]] | [[xeryerse\|어여세(矮神星)]] | 1 | 외행성<br>얼음 행성 |
 

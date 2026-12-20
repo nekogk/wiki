@@ -13,6 +13,7 @@
 | [[crererube_line\|츠레레루베선]] | ^ | < |
 | **개업일** | < | < |
 | [[zshashizu_line\|즈샤시주선]] | [[rimi_era\|리미]] 26년 상강 17일 | < |
+| [[crererube_line\|츠레레루베선]] | [[rimi_era\|리미]] 41년 소만 7일 | < |
 
 # 개요
 **하타레체투4가역**은 [[sluqecu_metropolis|슬루케추시]] 지하철 [[zshashizu_line|즈샤시주선]]과 [[crererube_line|츠레레루베선]]의 환승역이다.
