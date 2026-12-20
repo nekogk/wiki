@@ -2,7 +2,7 @@
 | <big>현림궁역</big><br>玄臨宮駅 \| Gyru Palace Station | < | < |
 | :-: | :-: | :--: |
 | <small>[[qecudeba_station\|케추데바]] 방면</small><br>[[hatarechetu_station\|하타레체투]]<br>← 0.7 km | ![[tobarye_line_icon.png\|32]]<br><small>[[tobarye_line\|토바례선]]</small><br><small>(SQ0152)</small> | <small>[[rebeyo_station\|레베요]] 방면</small><br>[[sluqecu_station\|슬루케추]]<br>0.6 km → |
-| ![[map:20454,36474,-1\|400x160]] | < | < |
+| ![[map:20415,36523,-1\|400x160]] | < | < |
 | **주소** | < | < |
 | [[sluqecu_metropolis\|슬루케추시]] [[shishices_ward\|시시체스구]] | < | < |
 | [[tobarye_line\|토바례선]] | 하타레체투3가 10-12 | < |
