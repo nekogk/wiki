@@ -1,6 +1,6 @@
 ![[sluqecu_ward]]
 
-| <big>미세메구</big><br>栄海区 \| Miseme Ward | < |
+| <table><tbody><tr><td>![[miseme_ward_emblem.png\|64]]</td><td><big>**미세메구**</big><br>栄海区<br>Miseme Ward</td></tr></tbody></table> | < |
 | :--: | :---: |
 | ![[map:18849,38789,-2\|400x160]] | < |
 | **구청 소재지** | 미세메 3가 2-13 |
