@@ -5,7 +5,7 @@
 | ![[ceqime.png\|320]] | < |
 | **출생** | [[mige_era\|미게]] 4년 입춘 9일 |
 | ^ | [[rushisewhu_metropolis\|루시세우시]] |
-| **거주지** | [[ayusanya_county\|아유사냐현]] [[miwha_ward\|미와진]] [[rushimis\|우루시가 4-1]] |
+| **거주지** | [[cayusanya_county\|차유사냐현]] [[miwha_ward\|미와진]] [[rushimis\|우루시가 4-1]] |
 | **국적** | **없음** |
 | **신체** | 154cm \| 41kg |
 | **가족** | [[rushichi\|루시치]], [[meriha\|메리하]] |
