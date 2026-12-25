@@ -19,7 +19,7 @@
 | **궤간** | 1435mm |
 | **선로구성** | 복복선 <small>(요페사에 ~ 코일리세즈)</small><br>복선 <small>(다지차체 ~ 요페사에, 코일리세즈 ~ 베게세메)</small><br>단선 <small>(로쇼스푸 ~ 라토)</small> |
 | **통행방향** | 우측통행 |
-| **개통 연혁** | [[rimi_era\|리미]] 41년 [[birisebu_station\|비리세부]] ↔ [[isteba_station\|이스테바]]<br>[[rimi_era\|리미]] 41년 [[isteba_station\|이스테바]] ↔ [[koxilisez_station\|코일리세즈]] [[lesayu_line\|레사유선]]에서 이관<br>[[shoje_era\|쇼제]] 6년 [[lano_station\|라노]] ↔ [[birisebu_station\|비리세부]]<br>[[shoje_era\|쇼제]] 8년 [[lato_station\|라토]] ↔ [[lano_station\|라노]]<br>[[shoje_era\|쇼제]] 16년 [[koxilisez_station\|코일리세즈]] ↔ [[begheseme_station\|베게세메]]<br>[[whida_era\|위다]] 11년 [[dajicache_station\|다지차체]] ↔ [[roshosfu_station\|로쇼스푸]] |
+| **개통 연혁** | [[rimi_era\|리미]] 41년 [[birisebu_station\|비리세부]] ↔ [[yujuhateba_station\|유주하테바]]<br>[[rimi_era\|리미]] 41년 [[yujuhateba_station\|유주하테바]] ↔ [[koxilisez_station\|코일리세즈]] [[lesayu_line\|레사유선]]에서 이관<br>[[shoje_era\|쇼제]] 6년 [[lano_station\|라노]] ↔ [[birisebu_station\|비리세부]]<br>[[shoje_era\|쇼제]] 8년 [[lato_station\|라토]] ↔ [[lano_station\|라노]]<br>[[shoje_era\|쇼제]] 16년 [[koxilisez_station\|코일리세즈]] ↔ [[begheseme_station\|베게세메]]<br>[[whida_era\|위다]] 11년 [[dajicache_station\|다지차체]] ↔ [[roshosfu_station\|로쇼스푸]] |
 
 # 개요
 **비고세푸선** 또는 [[sluqecu_metropolis|슬루케추시]] 도시철도 5호선은 [[xigoshazsha_region|동경권]] 전철의 한 노선으로 [[biremu_station|비레무역]]에서 [[begheseme_station|베게세메역]]을 잇는 본선과 [[lato_station|라토역]]에서 [[roshosfu_station|로쇼스푸역]]을 잇는 라토지선으로 구성되어 있다.
